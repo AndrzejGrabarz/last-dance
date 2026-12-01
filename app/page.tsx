@@ -10,6 +10,7 @@ export default function Home() {
         <nav>
           <a href="/lessons/01-ga4.html">Dokumentacja GA4</a>
           <a href="#dziennik">Dziennik</a>
+          <a href="/statystyka">Statystyka</a>
         </nav>
       </header>
       <main>
@@ -91,4 +92,5 @@ export default function Home() {
     </>
   );
 }
+
 

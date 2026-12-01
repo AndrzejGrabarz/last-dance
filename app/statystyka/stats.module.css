@@ -1,0 +1,7 @@
+.dashboard { max-width: 760px; padding: 2rem 0 4rem; }
+.dashboard h1 { font-size: clamp(2.5rem, 8vw, 5rem); margin: 0 0 1rem; }
+.level, .metrics div { padding: clamp(1rem, 4vw, 2rem); background: #19221c; border: 1px solid #38413b; }
+.level h2 { margin: 0; color: #c1f47d; }
+.level progress { width: 100%; accent-color: #c1f47d; }
+.metrics { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; }
+.metrics dd { font-size: 2.5rem; font-weight: 700; margin: 0; }
