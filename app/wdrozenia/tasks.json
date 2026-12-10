@@ -1,0 +1,142 @@
+[
+  {
+    "title": "Pomiar i SEO",
+    "tasks": [
+      {
+        "id": "gtm-preview",
+        "title": "Sprawdzić kontener webowy GTM",
+        "description": "Uruchomić Tag Assistant, wykonać zdarzenie testowe i potwierdzić, które tagi się uruchomiły."
+      },
+      {
+        "id": "sgtm-flow",
+        "title": "Przetestować przepływ przez sGTM",
+        "description": "Spisać wymagania kontenera serwerowego i prześledzić zdarzenie od wejścia do platformy docelowej."
+      },
+      {
+        "id": "google-integration",
+        "title": "Wybrać i sprawdzić integrację Google",
+        "description": "Ustalić, czy potrzebny jest Google tag gateway, konkretne Google API, czy oba rozwiązania. Zweryfikować wybraną opcję zdarzeniem testowym."
+      },
+      {
+        "id": "meta-capi",
+        "title": "Sprawdzić Meta Conversions API",
+        "description": "Wysłać zdarzenie testowe i zweryfikować deduplikację, jeśli równolegle działa Meta Pixel."
+      },
+      {
+        "id": "seo-index",
+        "title": "Sprawdzić indeksowanie i podstawy SEO",
+        "description": "Przejrzeć robots.txt, mapę witryny, metadane i linkowanie. Spisać poprawki dla Last Dance."
+      }
+    ]
+  },
+  {
+    "title": "Praca z agentami i domena",
+    "tasks": [
+      {
+        "id": "prompt-template",
+        "title": "Przygotować szablon promptu",
+        "description": "Zapisać pola na cel, kontekst, zakres, ograniczenia i kryteria odbioru. Wypróbować szablon na jednym zadaniu."
+      },
+      {
+        "id": "agent-rules",
+        "title": "Ustalić zasady pracy agentów z repozytorium",
+        "description": "Opisać sprawdzanie instrukcji przed zmianą, weryfikację wyniku oraz czynności wymagające decyzji właściciela."
+      },
+      {
+        "id": "buy-domain",
+        "title": "Wybrać i kupić domenę",
+        "description": "Porównać dostępne nazwy i koszt odnowienia, a potem zarejestrować wybraną domenę."
+      },
+      {
+        "id": "connect-domain",
+        "title": "Podłączyć domenę do Last Dance",
+        "description": "Skonfigurować domenę w hostingu i sprawdzić HTTPS oraz dostępność podstron."
+      },
+      {
+        "id": "copter-panel",
+        "title": "Przejrzeć panel zapamiętany jako „Copter”",
+        "description": "Po podpięciu domeny potwierdzić nazwę panelu i spisać jego funkcje oraz dostępne ustawienia."
+      }
+    ]
+  },
+  {
+    "title": "Debugowanie pomiaru na żywo",
+    "tasks": [
+      {
+        "id": "network-test",
+        "title": "Prześledzić żądanie w DevTools → Network",
+        "description": "Zapisać czas, miejsce docelowe, parametry i kod odpowiedzi dla zdarzenia testowego."
+      },
+      {
+        "id": "ga4-debugview",
+        "title": "Potwierdzić zdarzenie w GA4 DebugView",
+        "description": "Porównać nazwę i parametry zdarzenia z danymi widocznymi w Network."
+      },
+      {
+        "id": "meta-test-events",
+        "title": "Potwierdzić zdarzenie w Meta Test Events",
+        "description": "Sprawdzić, czy pojawiło się zdarzenie testowe i czy widać źródło jego wysyłki."
+      },
+      {
+        "id": "tracking-params",
+        "title": "Spisać identyfikatory i sygnały zgody",
+        "description": "Zweryfikować GCLID, gcd, w tym zapamiętany zapis z trzema jedynkami, oraz ID zdarzenia i zamówienia. Spisać oczekiwane wartości i typowe błędy."
+      },
+      {
+        "id": "live-panels",
+        "title": "Zaprojektować panele walidacji na żywo",
+        "description": "Dla każdej integracji zestawić zapis w Last Dance z wysyłką żądania, odpowiedzią HTTP i przyjęciem zdarzenia przez platformę. Pokazać statusy, kody i brakujące pola."
+      }
+    ]
+  },
+  {
+    "title": "Treści, interakcje i wydajność",
+    "tasks": [
+      {
+        "id": "interactive-tools",
+        "title": "Porównać opcje animacji i wykresów",
+        "description": "Na jednej lekcji wypróbować animację, interaktywny wykres i ćwiczenie. Sprawdzić działanie na telefonie."
+      },
+      {
+        "id": "audio",
+        "title": "Wypróbować czytanie na głos i nagrania",
+        "description": "Przygotować próbkę syntezy mowy i własne nagranie krótkiego poradnika."
+      },
+      {
+        "id": "content-structure",
+        "title": "Zaplanować strukturę materiałów",
+        "description": "Ustalić organizację artykułów, zdjęć i multimediów oraz zasady dodawania nowych treści."
+      },
+      {
+        "id": "performance",
+        "title": "Sprawdzić wydajność reprezentatywnej lekcji",
+        "description": "Zmierzyć ładowanie na telefonie. Porównać wpływ kompresji zdjęć i ładowania materiałów poza pierwszym ekranem na żądanie."
+      }
+    ]
+  },
+  {
+    "title": "Rozwój platformy",
+    "tasks": [
+      {
+        "id": "xp",
+        "title": "Rozwinąć XP i śledzenie postępów",
+        "description": "Ustalić, za jakie ukończone tematy, ćwiczenia i wdrożenia przyznawać XP."
+      },
+      {
+        "id": "rpg-paths",
+        "title": "Rozpisać ścieżki nauki w stylu RPG",
+        "description": "Po przygotowaniu pierwszych materiałów pokazać, czego uczy dana technologia i jakie projekty można z nią wykonać."
+      },
+      {
+        "id": "accounts",
+        "title": "Zaplanować logowanie",
+        "description": "Określić sposób tworzenia konta i powrotu użytkownika do swoich materiałów."
+      },
+      {
+        "id": "progress-db",
+        "title": "Zaprojektować zapis postępów w bazie",
+        "description": "Określić, jakie dane powiązać z kontem, aby postęp był dostępny na różnych urządzeniach."
+      }
+    ]
+  }
+]

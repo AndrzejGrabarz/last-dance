@@ -11,6 +11,9 @@ export default function Home() {
           <a href="/lessons/01-ga4.html">Dokumentacja GA4</a>
           <a href="#dziennik">Dziennik</a>
           <a href="/statystyka">Statystyka</a>
+          <a href="/slownik">Słownik</a>
+          <a href="/tematy">Tematy do opracowania</a>
+          <a href="/wdrozenia">Wdrożenia</a>
         </nav>
       </header>
       <main>
@@ -92,5 +95,3 @@ export default function Home() {
     </>
   );
 }
-
-

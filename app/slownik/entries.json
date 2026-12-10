@@ -1,0 +1,267 @@
+[
+  {
+    "section": "Indeks pojęć z pierwszego wdrożenia",
+    "term": "GitHub Actions",
+    "description": "pojawiło się przy pytaniu, kto ma uruchamiać automatyczne wdrożenie po zmianie kodu."
+  },
+  {
+    "section": "Indeks pojęć z pierwszego wdrożenia",
+    "term": "Build",
+    "description": "w logu Cloudflare zobaczyliśmy komunikat „Success! Build completed”."
+  },
+  {
+    "section": "Indeks pojęć z pierwszego wdrożenia",
+    "term": "Deployment (wdrożenie)",
+    "description": "otworzyliśmy opublikowaną wersję Last Dance pod adresem workers.dev."
+  },
+  {
+    "section": "Indeks pojęć z pierwszego wdrożenia",
+    "term": "Auto-deployment (automatyczne wdrożenie)",
+    "description": "chcemy, żeby wysłanie zmian na GitHuba aktualizowało stronę."
+  },
+  {
+    "section": "Indeks pojęć z pierwszego wdrożenia",
+    "term": "Branch (gałąź)",
+    "description": "rozważaliśmy osobną gałąź do przeniesienia strony na Next.js."
+  },
+  {
+    "section": "Indeks pojęć z pierwszego wdrożenia",
+    "term": "Default branch (gałąź domyślna)",
+    "description": "w repozytorium Last Dance pracujemy na main."
+  },
+  {
+    "section": "Indeks pojęć z pierwszego wdrożenia",
+    "term": "Production branch (gałąź produkcyjna)",
+    "description": "w Cloudflare wybieraliśmy, z której gałęzi publikować stronę dla odwiedzających."
+  },
+  {
+    "section": "Indeks pojęć z pierwszego wdrożenia",
+    "term": "Klucz",
+    "description": "przy konfiguracji wdrożeń pojawiło się pytanie, jaki „klucz” trzeba przekazać i komu."
+  },
+  {
+    "section": "Indeks pojęć z pierwszego wdrożenia",
+    "term": "API",
+    "description": "skrót pojawił się w nazwie pola „API token”."
+  },
+  {
+    "section": "Indeks pojęć z pierwszego wdrożenia",
+    "term": "API token (token API)",
+    "description": "formularz Cloudflare pokazał „Create new token”. Do wyjaśnienia: kto potrzebuje tokenu, do czego, kiedy jest tworzony automatycznie i kiedy trzeba go przekazać samodzielnie."
+  },
+  {
+    "section": "Indeks pojęć z pierwszego wdrożenia",
+    "term": "Cloudflare",
+    "description": "w panelu tej usługi podłączyliśmy projekt do hostingu."
+  },
+  {
+    "section": "Indeks pojęć z pierwszego wdrożenia",
+    "term": "Cloudflare Workers",
+    "description": "w sekcji Workers & Pages znaleźliśmy aplikację last-dance i jej adres workers.dev."
+  },
+  {
+    "section": "Indeks pojęć z pierwszego wdrożenia",
+    "term": "Workers Builds",
+    "description": "nazwa pojawiła się przy sprawdzaniu połączenia repozytorium GitHub z automatycznym wdrożeniem."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Hosting",
+    "description": "usługa udostępniania strony odwiedzającym. Hosting Last Dance zapewnia Cloudflare Workers."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Serwer",
+    "description": "komputer lub program odpowiadający na żądania. Gdy otwierasz stronę, przeglądarka prosi serwer o jej treść."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Klient",
+    "description": "program wysyłający żądanie, np. przeglądarka odwiedzającego."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Domena",
+    "description": "nazwa w internecie, np. example.com. Rejestrując domenę, uzyskujesz prawo korzystania z nazwy przez opłacony okres."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Abonent domeny",
+    "description": "osoba lub firma, na którą zarejestrowano nazwę. Przy własnym projekcie podajesz swoje dane."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Rejestrator",
+    "description": "firma, u której rejestrujesz i odnawiasz domenę. Tu też możesz ustawić serwery nazw."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Odnowienie",
+    "description": "przedłużenie rejestracji. Cena kolejnego roku może różnić się od ceny zakupu."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "TLD",
+    "description": "końcówka domeny, np. .pl albo .com. Wybierasz ją razem z nazwą."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Domena główna / apex",
+    "description": "sama zarejestrowana nazwa, np. example.com. W panelach DNS często oznaczona jako @."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Subdomena",
+    "description": "nazwa pod istniejącą domeną, np. www.example.com. Obecny adres Last Dance też jest subdomeną, w domenie workers.dev."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "URL i ścieżka",
+    "description": "w przykładowym URL https://example.com/statystyka część example.com to nazwa hosta, a /statystyka to ścieżka do podstrony."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "IP, IPv4, IPv6",
+    "description": "adres używany do komunikacji w sieci i jego dwie wersje. Kreator Custom Domain przypisuje nazwę do Workera bez ręcznego wpisywania IP."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "DNS",
+    "description": "system przechowujący informacje o nazwach domen, m.in. dokąd kierować ruch WWW i pocztę."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Strefa DNS",
+    "description": "zestaw ustawień DNS zarządzanych dla domeny. Przed podpięciem Workera sprawdzasz jej status w Cloudflare."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Serwer nazw / nameserver (NS)",
+    "description": "serwer odpowiadający za informacje DNS domeny. Przy domenie kupionej gdzie indziej Cloudflare poda konkretne nazwy do wpisania u rejestratora."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Delegacja",
+    "description": "wskazanie, które serwery nazw mają odpowiadać za domenę. To łączy panel rejestratora z obsługą DNS w Cloudflare."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Resolver DNS",
+    "description": "usługa, która wyszukuje odpowiedź DNS dla urządzenia i może ją tymczasowo zapamiętać."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Rekord DNS",
+    "description": "pojedynczy wpis w ustawieniach domeny. A wskazuje IPv4, AAAA wskazuje IPv6, a CNAME kieruje jedną nazwę na drugą."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "MX i TXT",
+    "description": "rekord MX kieruje pocztę, TXT przechowuje tekst używany m.in. do potwierdzenia kontroli nad domeną. Przy przenoszeniu DNS używanej domeny warto sprawdzić oba."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "TTL, cache i propagacja DNS",
+    "description": "TTL określa czas przechowywania odpowiedzi w pamięci podręcznej. Dlatego po zmianie DNS różni odwiedzający mogą przez pewien czas widzieć różne wyniki."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "HTTP, HTTPS, TLS i certyfikat",
+    "description": "HTTP służy do przesyłania treści strony. HTTPS używa TLS do ochrony połączenia, a certyfikat pomaga przeglądarce potwierdzić nazwę serwisu. Przy Custom Domain certyfikat wystawia Cloudflare."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Custom Domain",
+    "description": "ustawienie Workera przypisujące mu własną domenę lub subdomenę. Obejmuje również ścieżki takie jak /statystyka."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Przekierowanie",
+    "description": "odpowiedź kierująca przeglądarkę pod nowy URL, np. z wersji z www na wybrany adres główny."
+  },
+  {
+    "section": "Adres strony, serwer i domena",
+    "term": "Local storage",
+    "description": "pamięć przeglądarki przypisana do konkretnego pochodzenia strony. Po przejściu z workers.dev na własną domenę dziennik i XP mogą zacząć się od zera. Dawne wpisy pozostają dostępne pod starym adresem w tej samej przeglądarce."
+  },
+  {
+    "section": "Pomiar i kampanie reklamowe",
+    "term": "GA4",
+    "description": "Google Analytics 4 zbiera zdarzenia z witryny, np. zakup zapisany jako purchase."
+  },
+  {
+    "section": "Pomiar i kampanie reklamowe",
+    "term": "transaction_id",
+    "description": "identyfikator zamówienia przesyłany w zdarzeniu purchase. Przykładowe ID TEST-123 można porównać w zamówieniu, tagu i zdarzeniu GA4."
+  },
+  {
+    "section": "Pomiar i kampanie reklamowe",
+    "term": "dataLayer",
+    "description": "miejsce, w którym witryna udostępnia tagom dane, np. ID potwierdzonego zamówienia."
+  },
+  {
+    "section": "Pomiar i kampanie reklamowe",
+    "term": "GTM",
+    "description": "Google Tag Manager uruchamia tagi według reguł. Przykładowa reguła uruchamia tag zakupu po otrzymaniu zdarzenia z koszyka."
+  },
+  {
+    "section": "Pomiar i kampanie reklamowe",
+    "term": "sGTM",
+    "description": "kontener GTM działający po stronie serwera. Może odebrać zdarzenie, przetworzyć je i przekazać do wybranej usługi."
+  },
+  {
+    "section": "Pomiar i kampanie reklamowe",
+    "term": "Google tag gateway",
+    "description": "rozwiązanie pozwalające obsługiwać ruch związany z tagiem Google przez własną domenę. W Last Dance trzeba sprawdzić wariant oraz ustalić, czy potrzebne jest także Google API."
+  },
+  {
+    "section": "Pomiar i kampanie reklamowe",
+    "term": "Meta Conversions API",
+    "description": "interfejs do przekazywania zdarzeń do Meta z serwera lub integracji. Gdy ten sam zakup raportuje Pixel, sprawdza się deduplikację."
+  },
+  {
+    "section": "Pomiar i kampanie reklamowe",
+    "term": "Consent Mode",
+    "description": "mechanizm pozwalający tagom Google reagować na stan zgody przekazany przez baner. W Last Dance test powinien objąć m.in. odmowę i późniejszą zmianę decyzji."
+  },
+  {
+    "section": "Pomiar i kampanie reklamowe",
+    "term": "Konwersje główne i drugoplanowe",
+    "description": "role działań powodujących konwersję w Google Ads. Warto sprawdzić, które działania widać w raportach i które są używane do ustalania stawek w danej kampanii."
+  },
+  {
+    "section": "Pomiar i kampanie reklamowe",
+    "term": "Sygnały o odbiorcach",
+    "description": "dane o grupach użytkowników, które pomagają kampanii znaleźć odbiorców. Przykładem jest lista wcześniejszych klientów."
+  },
+  {
+    "section": "Pomiar i kampanie reklamowe",
+    "term": "Strategia ustalania stawek",
+    "description": "sposób dobierania stawek w aukcjach. Przykładowe porównanie to kampania nastawiona na liczbę zakupów i kampania nastawiona na ich łączną wartość."
+  },
+  {
+    "section": "Pomiar i kampanie reklamowe",
+    "term": "Utracony udział w wyświetleniach",
+    "description": "wskaźnik pomagający ustalić, czy reklama traciła potencjalne wyświetlenia z powodu budżetu lub rankingu."
+  },
+  {
+    "section": "Pomiar i kampanie reklamowe",
+    "term": "SEO",
+    "description": "prace ułatwiające wyszukiwarce odnajdywanie i rozumienie stron. Dla Last Dance przykładem jest sprawdzenie, czy nowe podstrony mają własne tytuły i prowadzą do nich linki."
+  },
+  {
+    "section": "Pomiar i kampanie reklamowe",
+    "term": "User-ID",
+    "description": "Identyfikator konta nadawany przez witrynę. Przykład do sprawdzenia w Last Dance to konto testowe użyte na dwóch urządzeniach."
+  },
+  {
+    "section": "Pomiar i kampanie reklamowe",
+    "term": "User-provided data collection",
+    "description": "Ustawienie dotyczące zbierania danych przekazanych przez użytkownika. Do opracowania pozostaje działanie przełącznika i konfiguracja przesyłania tych danych."
+  },
+  {
+    "section": "Pomiar i kampanie reklamowe",
+    "term": "Reporting identity",
+    "description": "Ustawienie sposobu identyfikowania użytkowników w raportach GA4. Test polega na porównaniu tego samego raportu po zmianie trybu i sprawdzeniu roli danych modelowanych."
+  }
+]
