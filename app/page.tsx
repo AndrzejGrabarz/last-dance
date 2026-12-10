@@ -1,11 +1,12 @@
+import styles from "./home.module.css";
 import Script from "next/script";
 
 export default function Home() {
   return (
-    <>
+    <div className={styles.home}>
       <header>
-        <a className="brand" href="/">
-          <i>LD</i> Last Dance
+        <a className="brand" href="/" aria-label="Last Dance — strona główna">
+          <svg width="48" height="48" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><circle cx="32" cy="32" r="25" /><path d="M8 32q24-29 48 0-24 29-48 0Z" /><circle cx="32" cy="32" r="6" /></svg>
         </a>
         <nav>
           <a href="/lessons/01-ga4.html">Dokumentacja GA4</a>
@@ -92,6 +93,6 @@ export default function Home() {
         Last Dance <span>Osobiste laboratorium marketingu</span>
       </footer>
       <Script src="/assets/home.js" strategy="afterInteractive" />
-    </>
+    </div>
   );
 }
