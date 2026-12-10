@@ -8,13 +8,14 @@ export default function Home() {
         <a className="brand" href="/" aria-label="Last Dance — strona główna">
           <svg width="48" height="48" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><circle cx="32" cy="32" r="25" /><path d="M8 32q24-29 48 0-24 29-48 0Z" /><circle cx="32" cy="32" r="6" /></svg>
         </a>
-        <nav>
+        <nav style={{ flexWrap: "wrap" }}>
           <a href="/lessons/01-ga4.html">Dokumentacja GA4</a>
           <a href="#dziennik">Dziennik</a>
           <a href="/statystyka">Statystyka</a>
           <a href="/slownik">Słownik</a>
           <a href="/tematy">Tematy do opracowania</a>
           <a href="/wdrozenia">Wdrożenia</a>
+          <a href="/las">Las</a>
         </nav>
       </header>
       <main>
