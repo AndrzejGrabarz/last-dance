@@ -4,3 +4,28 @@
 *.tsbuildinfo
 .env*
 !.env.example
+
+# Local Codex state. Share only reviewed agent definitions.
+/.codex/*
+!/.codex/agents/
+/.codex/agents/*
+!/.codex/agents/*.toml
+/.codex/agents/*.local.toml
+/.agents/*
+!/.agents/skills/
+/.agents/skills/**/*
+!/.agents/skills/**/
+!/.agents/skills/*/SKILL.md
+
+# Private workspace and numbered session notes (already tracked notes stay tracked)
+/docs/prywatne/
+/docs/[0-9]*-notatka*.md
+/docs/tematy/*
+!/docs/tematy/INDEKS.md
+*.local.md
+*.pem
+*.key
+*.p12
+*.pfx
+/.dev.vars*
+/.wrangler/
