@@ -10,8 +10,8 @@ export default function GlossaryPage() {
     <Notes title="Słownik pojęć">
       <section>
         <h2>AI Engineering</h2>
-        <a href="/slownik/harness-engineering"><strong>Harness engineering</strong> →</a>
-        <p>Co łączy magazyn z pracą agentów AI? Od głosówki do sprawdzonego hasła w Last Dance.</p>
+        <a href="/wspolpraca-z-ai#harness"><strong>Harness engineering</strong> →</a>
+        <p>Współpraca z AI · Jak organizuję pracę agentów w Last Dance?</p>
       </section>
       {sections.map(section => (
         <section key={section}>

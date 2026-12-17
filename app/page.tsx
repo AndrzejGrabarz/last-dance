@@ -12,6 +12,7 @@ export default function Home() {
           <a href="/lessons/01-ga4.html">Dokumentacja GA4</a>
           <a href="#dziennik">Dziennik</a>
           <a href="/statystyka">Statystyka</a>
+          <a href="/wspolpraca-z-ai">Współpraca z AI</a>
           <a href="/slownik">Słownik</a>
           <a href="/tematy">Tematy do opracowania</a>
           <a href="/wdrozenia">Wdrożenia</a>
@@ -32,9 +33,16 @@ export default function Home() {
               dokumentację, porządkuję teorię i zapisuję wyniki samodzielnych
               wdrożeń.
             </p>
-            <a className="button" href="/lessons/01-ga4.html">
-              Otwórz dokumentację GA4
-            </a>
+            <div className={styles.topics}>
+              <a href="/lessons/01-ga4.html">
+                <small>Dokumentacja</small>
+                <span>GA4 i GTM</span>
+              </a>
+              <a href="/wspolpraca-z-ai">
+                <small>Część 01 · Harness</small>
+                <span>Współpraca z AI</span>
+              </a>
+            </div>
           </div>
           <figure>
             <img src="/assets/portret.jpg" alt="Andrzej nad górskim jeziorem" />
