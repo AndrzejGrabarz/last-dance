@@ -4,6 +4,7 @@ Publiczne punkty startowe z [listy tematów](../../app/tematy/page.tsx). Kolejno
 
 | Identyfikator | Pytanie | Stan |
 |---|---|---|
+| [harness-engineering](../../app/slownik/harness-engineering/page.tsx) | Jak zorganizować środowisko pracy agentów i sprawdzić wynik? | Słownik · /slownik/harness-engineering · weryfikacja 17.12.2026 |
 | ga4-transaction-id | Jak prześledzić transaction_id od testowego zamówienia do purchase i sprawdzić ponowną wysyłkę? | Kandydat do pilotażu |
 | ga4-user-id | Jak sprawdzić zachowanie przed logowaniem, po logowaniu i po wylogowaniu? | Do opracowania |
 | ga4-reporting-identity | Jak porównać tryby raportowania na jednym raporcie? | Do opracowania |
