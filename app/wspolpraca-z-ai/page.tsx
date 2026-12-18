@@ -1,3 +1,4 @@
+import Campaign from "./Campaign";
 import { Notes } from "../notes";
 import styles from "./harness.module.css";
 
@@ -27,6 +28,11 @@ export default function AiCollaboration() {
         <article className={styles.article}>
           <section id="harness">
             <h2>Co to właściwie jest ten harness?</h2>
+            <dl className={styles.definition}>
+              <dt><dfn>Harness</dfn></dt>
+              <dd>System, który umożliwia modelowi AI działanie w roli agenta. Przyjmuje zadanie, przekazuje modelowi potrzebne informacje, obsługuje wywołania narzędzi i zwraca ich wyniki do modelu. Cykl może zakończyć się wykonaniem zadania, zatrzymać na prośbie o zgodę lub zostać przerwany przez błąd albo limit. Może też zapisywać przebieg zadania i umożliwiać jego wznowienie.</dd>
+              <dd><small>Parafraza · <a href="https://www.anthropic.com/research/demystifying-evals-for-ai-agents">Anthropic</a> i <a href="https://developers.openai.com/api/docs/guides/agents/sandboxes">OpenAI</a></small></dd>
+            </dl>
             <p>Zacząłem od tego, że chciałem sobie zorganizować pracę z AI przy tworzeniu Last Dance. Wydzieliliśmy miejsce na bazę wiedzy, ustaliliśmy zasady współpracy, stworzyliśmy agentów odpowiedzialnych za różne zadania i opisaliśmy, jak mają przekazywać sobie efekty swojej pracy.</p>
             <p>No i zacząłem się zastanawiać, czy to, co właśnie zrobiliśmy, ma już jakąś branżową nazwę.</p>
             <p>Okazuje się, że całkiem sporo z tego, czym się zajmowaliśmy, mieści się w pojęciu <a href="https://openai.com/index/harness-engineering/"><strong>Harness Engineering</strong></a>, czyli projektowania środowiska pracy agentów AI.</p>
@@ -36,7 +42,20 @@ export default function AiCollaboration() {
           <section id="od-promptu">
             <h2>A jak doszliśmy od pisania promptów do projektowania całego środowiska?</h2>
             <p>Początkowo, kiedy chciałem uzyskać lepszą odpowiedź od AI, zastanawiałem się przede wszystkim nad tym, jak napisać lepszego prompta. Jak precyzyjniej opisać, czego oczekuję, jakie podać przykłady, jakich użyć sformułowań. To obszar <strong>Prompt Engineeringu</strong>.</p>
-            <p>Potem dochodzi kwestia tego, na jakiej wiedzy model ma pracować. Mogę mu przecież udostępnić dokumentację, materiały referencyjne, wcześniejsze ustalenia czy know-how mojej firmy. Dobieraniem informacji, które model powinien mieć do dyspozycji w danym momencie, zajmuje się <a href="https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"><strong>Context Engineering</strong></a>.</p>
+            <p>Potem dochodzi kwestia tego, na jakiej wiedzy model ma pracować. Mogę mu przecież udostępnić dokumentację, materiały referencyjne, wcześniejsze ustalenia czy know-how mojej firmy. Dobieraniem informacji, które model powinien mieć do dyspozycji w danym momencie, zajmuje się <button type="button" className={styles.term} popoverTarget="context-engineering" aria-haspopup="dialog" lang="en">Context Engineering</button>.</p>
+            <div className={styles.panel} id="context-engineering" popover="auto" role="dialog" aria-labelledby="context-heading">
+              <div className={styles.bar}>
+                <span>Last Dance · Słownik</span>
+                <button type="button" popoverTarget="context-engineering" popoverTargetAction="hide" autoFocus>
+                  Zamknij <span aria-hidden="true">×</span>
+                </button>
+              </div>
+              <h3 id="context-heading" lang="en">Context Engineering</h3>
+              <p>Co agent powinien mieć przed oczami, kiedy zabiera się do pracy? Inżynieria kontekstu polega na dobieraniu i porządkowaniu instrukcji, materiałów i wyników wcześniejszych działań na potrzeby kolejnego kroku.</p>
+              <Campaign />
+              <p>Wystarczyły dwie liczby. Polecenie mówi agentowi, co ma policzyć, a wybrane fragmenty raportu i briefu dają mu potrzebne dane.</p>
+              <small>Źródło · <a href="https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents" target="_blank" rel="noopener noreferrer">Anthropic, <cite lang="en">Effective context engineering for AI agents</cite> ↗</a></small>
+            </div>
             <p>Przy harnessie zaczynam się zastanawiać, ile z tego mogę przygotować raz i wykorzystywać przy kolejnych zadaniach. Czy za każdym razem muszę sam pisać szczegółowe polecenie, załączać odpowiednie pliki i pilnować kolejności wykonywania pracy?</p>
             <p>W Last Dance chciałbym móc po prostu nagrać głosówkę, nawet dość chaotyczną, a agent miałby na jej podstawie ustalić, co chcę zrobić, podzielić to na zadania i przydzielić odpowiednie zasoby. Taką funkcję w zespole agentów może pełnić <a href="https://www.anthropic.com/research/building-effective-agents">orkiestrator</a>.</p>
           </section>
@@ -127,6 +146,14 @@ export default function AiCollaboration() {
             <p>Od takiego podziału zacząłbym testy. Ciekawi mnie jednak, czy przy dobrze przygotowanym środowisku pracy część zadań, które dzisiaj przypisałbym do High, dałoby się równie dobrze wykonać na Medium albo nawet Low.</p>
             <p>I ile faktycznie udałoby się w ten sposób zaoszczędzić, gdyby doliczyć wszystkie poprawki, dodatkowe próby i czas, który sam muszę na nie poświęcić?</p>
           </section>
+          <script dangerouslySetInnerHTML={{ __html: `
+            document.getElementById("context-engineering").addEventListener("focusout", function (event) {
+              const next = event.relatedTarget;
+              if (!next || this.contains(next) || !this.matches(":popover-open")) return;
+              if (next.popoverTargetElement === this && next.matches(":active")) return;
+              this.hidePopover();
+            });
+          ` }} />
         </article>
       </div>
     </Notes>
